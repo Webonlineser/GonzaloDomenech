@@ -14,4 +14,30 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('click', () => segundoVideo.play());
   });
 });
+
+
+
+document.documentElement.classList.add("js");
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const seccion = document.querySelector(".sobre_mi");
+  const fotos = document.querySelector(".fotos_bio");
+  const texto = document.querySelector(".texto_bio");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        seccion.classList.add("visible");
+        fotos.classList.add("visible");
+        texto.classList.add("visible");
+      }
+    });
+  }, {
+    threshold: 0.2
+  });
+
+  if (seccion) observer.observe(seccion);
+
+});
   

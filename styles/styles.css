@@ -17,6 +17,10 @@ body {
   padding: 0 20px;
 }
 
+.titulo_foto{
+  font-size: 25px;
+}
+
 /* ============================================================
    🔹 NAVBAR (Bootstrap)
    ============================================================ */
@@ -92,8 +96,8 @@ span {
   text-align: center;
   margin: 20px 0;
   padding: 10px;
-  font-size: 22px;
-  letter-spacing: 8px;
+  font-size: 15px;
+  letter-spacing: 6px;
 }
 
 .box_texto_home {
